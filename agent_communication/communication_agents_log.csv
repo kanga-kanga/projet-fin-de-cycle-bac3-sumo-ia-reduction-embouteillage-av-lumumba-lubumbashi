@@ -1,0 +1,9 @@
+step,priority_axis,priority_score,outgoing_to_neighbor,neighbor_decision
+1,Kimbangu,81.58,25,preparer_phase_verte
+2,Lumumba,131.72,25,preparer_phase_verte
+3,Kimbangu,96.65,25,preparer_phase_verte
+4,Lumumba,105.58,25,preparer_phase_verte
+5,Kimbangu,81.58,25,preparer_phase_verte
+6,Lumumba,131.72,25,preparer_phase_verte
+7,Kimbangu,96.65,25,preparer_phase_verte
+8,Lumumba,105.58,25,preparer_phase_verte
