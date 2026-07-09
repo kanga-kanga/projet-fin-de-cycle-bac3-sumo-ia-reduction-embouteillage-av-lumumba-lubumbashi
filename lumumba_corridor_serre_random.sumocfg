@@ -1,0 +1,11 @@
+<configuration>
+    <input>
+        <net-file value="lumumba_corridor_serre.net.xml"/>
+        <route-files value="lumumba_corridor_serre_random.rou.xml"/>
+    </input>
+    <time>
+        <begin value="0"/>
+        <end value="3600"/>
+        <step-length value="1"/>
+    </time>
+</configuration>

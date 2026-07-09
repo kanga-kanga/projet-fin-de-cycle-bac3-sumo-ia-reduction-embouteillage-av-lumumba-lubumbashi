@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<configuration>
+    <input>
+        <net-file value="lumumba_kimbangu_tls.net.xml"/>
+        <route-files value="lumumba_kimbangu_realistic.rou.xml"/>
+    </input>
+
+    <time>
+        <begin value="0"/>
+        <end value="3600"/>
+        <step-length value="1"/>
+    </time>
+
+    <processing>
+        <time-to-teleport value="-1"/>
+        <ignore-route-errors value="true"/>
+    </processing>
+
+    <output>
+        <tripinfo-output value="tripinfo_adaptive.xml"/>
+        <summary-output value="summary_adaptive.xml"/>
+        <queue-output value="queue_adaptive.xml"/>
+    </output>
+</configuration>

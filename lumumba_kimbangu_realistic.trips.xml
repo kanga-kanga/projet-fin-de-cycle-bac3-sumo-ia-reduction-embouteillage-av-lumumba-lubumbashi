@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<routes>
+
+    <!-- Types de véhicules adaptés au trafic urbain observé à Lubumbashi -->
+    <vType id="car" vClass="passenger" accel="2.6" decel="4.5" sigma="0.5" length="5.0" maxSpeed="16.67"/>
+    <vType id="taxi" vClass="taxi" accel="2.4" decel="4.5" sigma="0.6" length="5.0" maxSpeed="15.00"/>
+    <vType id="hiace" vClass="bus" accel="1.8" decel="4.0" sigma="0.7" length="6.5" maxSpeed="13.89"/>
+    <vType id="bus" vClass="bus" accel="1.4" decel="3.8" sigma="0.7" length="11.0" maxSpeed="12.50"/>
+    <vType id="truck" vClass="truck" accel="1.2" decel="3.5" sigma="0.8" length="12.0" maxSpeed="11.11"/>
+    <vType id="motorcycle" vClass="motorcycle" accel="3.0" decel="5.0" sigma="0.8" length="2.0" maxSpeed="16.67"/>
+
+    <flow id="f1_car" type="car" from="-52253705#10" to="-52253705#9" begin="0" end="3600" number="650" departLane="best"/>
+    <flow id="f1_taxi" type="taxi" from="-52253705#10" to="-52253705#9" begin="0" end="3600" number="400" departLane="best"/>
+    <flow id="f1_hiace" type="hiace" from="-52253705#10" to="-52253705#9" begin="0" end="3600" number="550" departLane="best"/>
+    <flow id="f1_moto" type="motorcycle" from="-52253705#10" to="-52253705#9" begin="0" end="3600" number="200" departLane="best"/>
+    <flow id="f2_car" type="car" from="52253705#8" to="52253705#10" begin="0" end="3600" number="500" departLane="best"/>
+    <flow id="f2_taxi" type="taxi" from="52253705#8" to="52253705#10" begin="0" end="3600" number="350" departLane="best"/>
+    <flow id="f2_hiace" type="hiace" from="52253705#8" to="52253705#10" begin="0" end="3600" number="400" departLane="best"/>
+    <flow id="f2_moto" type="motorcycle" from="52253705#8" to="52253705#10" begin="0" end="3600" number="150" departLane="best"/>
+    <flow id="f3_car" type="car" from="-260737846#2" to="-458753131#2" begin="0" end="3600" number="250" departLane="best"/>
+    <flow id="f3_taxi" type="taxi" from="-260737846#2" to="-458753131#2" begin="0" end="3600" number="180" departLane="best"/>
+    <flow id="f3_hiace" type="hiace" from="-260737846#2" to="-458753131#2" begin="0" end="3600" number="220" departLane="best"/>
+    <flow id="f3_moto" type="motorcycle" from="-260737846#2" to="-458753131#2" begin="0" end="3600" number="50" departLane="best"/>
+    <flow id="f4_car" type="car" from="458753131#2" to="-52253705#9" begin="0" end="3600" number="230" departLane="best"/>
+    <flow id="f4_taxi" type="taxi" from="458753131#2" to="-52253705#9" begin="0" end="3600" number="150" departLane="best"/>
+    <flow id="f4_hiace" type="hiace" from="458753131#2" to="-52253705#9" begin="0" end="3600" number="170" departLane="best"/>
+    <flow id="f4_moto" type="motorcycle" from="458753131#2" to="-52253705#9" begin="0" end="3600" number="50" departLane="best"/>
+
+</routes>
